@@ -1,10 +1,9 @@
-# agent-chain-eu
+# agent-framework-eu
 
-EU rebrand of langchain-ai/langchain, the agent engineering platform.
+EU rebrand of [langchain-ai/langchain](https://github.com/langchain-ai/langchain), a framework for LLM applications, chains and agents.
 
-- Upstream: https://github.com/langchain-ai/langchain
-- Licence: MIT. Permissive, so a closed rebrand is allowed. The upstream LICENSE
-  file stays and is not changed.
-- What we add: this note, a Python runtime Dockerfile with the core packages, the EU naming.
-- Use: the orchestration layer for our multi-agent tracks (Track 8 research, data,
-  model, build, observe, creative, chief agents) on a client-owned runtime.
+- Licence: MIT. Upstream licence and notices are kept.
+- Open source: yes. This fork is public and fully open source.
+- What the system does: connects language models to data, tools and multi-step agent workflows.
+- What changed: README title, intro and badges; this notice. Import paths and public APIs are unchanged.
+- Buyer use case: EU teams need an open agent framework they can run with local or EU-hosted models.
